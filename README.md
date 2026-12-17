@@ -4,6 +4,21 @@
 
 ---
 
+<!-- readme-screenshots:start -->
+## 畫面預覽
+
+助理介面與專案內的虛構交通路網。助理截圖尚未連接模型與資料庫，保留原有未連線提示。
+
+**助理介面**
+
+<a href="docs/screenshots/transit-home.png"><img src="docs/screenshots/transit-home.png" alt="助理介面" width="900"></a>
+
+**交通路網**
+
+<a href="docs/screenshots/transit-map.png"><img src="docs/screenshots/transit-map.png" alt="交通路網" width="900"></a>
+
+<!-- readme-screenshots:end -->
+
 ## Table of Contents
 
 1. [What Is This Project?](#what-is-this-project) — overview of TransitFlow and what you will build
