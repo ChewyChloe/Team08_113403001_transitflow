@@ -4,12 +4,6 @@
 
 ---
 
-## Rail Network Preview
-
-![TransitFlow map of the fictional national rail and metro networks](./docs/transit-network.svg)
-
-This map is extracted from the [project's network map](./train-mock-data/network_map.html). It illustrates the fictional rail network used for route queries and transfers.
-
 ## Table of Contents
 
 1. [What Is This Project?](#what-is-this-project) — overview of TransitFlow and what you will build
